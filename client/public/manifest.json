@@ -1,0 +1,68 @@
+{
+  "name": "VitalForge AI - Personal Wellness Coach",
+  "short_name": "VitalForge",
+  "description": "AI-powered personalized wellness plans for fitness, nutrition, and mental health",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0a0a0a",
+  "theme_color": "#c4a747",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect fill='%230a0a0a' width='192' height='192'/><g fill='%23c4a747'><circle cx='96' cy='96' r='60'/><path d='M96 50 L110 75 L135 75 L115 90 L125 115 L96 100 L67 115 L77 90 L57 75 L82 75 Z'/></g></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect fill='%230a0a0a' width='512' height='512'/><g fill='%23c4a747'><circle cx='256' cy='256' r='160'/><path d='M256 133 L293 200 L360 200 L307 240 L333 307 L256 267 L179 307 L205 240 L152 200 L219 200 Z'/></g></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 540 720'><rect fill='%230a0a0a' width='540' height='720'/><text x='270' y='360' font-size='48' fill='%23c4a747' text-anchor='middle' dominant-baseline='middle'>VitalForge AI</text></svg>",
+      "sizes": "540x720",
+      "type": "image/svg+xml",
+      "form_factor": "narrow"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 720'><rect fill='%230a0a0a' width='1280' height='720'/><text x='640' y='360' font-size='48' fill='%23c4a747' text-anchor='middle' dominant-baseline='middle'>VitalForge AI</text></svg>",
+      "sizes": "1280x720",
+      "type": "image/svg+xml",
+      "form_factor": "wide"
+    }
+  ],
+  "categories": ["health", "fitness", "productivity"],
+  "shortcuts": [
+    {
+      "name": "Create Plan",
+      "short_name": "New Plan",
+      "description": "Start a new wellness plan",
+      "url": "/intake",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'><rect fill='%230a0a0a' width='96' height='96'/><g fill='%23c4a747'><circle cx='48' cy='48' r='30'/><path d='M48 25 L55 37 L67 37 L57 45 L62 57 L48 50 L34 57 L39 45 L29 37 L41 37 Z'/></g></svg>",
+          "sizes": "96x96",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "Dashboard",
+      "short_name": "Dashboard",
+      "description": "View your wellness plans",
+      "url": "/dashboard",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'><rect fill='%230a0a0a' width='96' height='96'/><g fill='%23c4a747'><rect x='20' y='20' width='56' height='56' rx='4'/><line x1='30' y1='35' x2='66' y2='35' stroke='%230a0a0a' stroke-width='2'/><line x1='30' y1='45' x2='66' y2='45' stroke='%230a0a0a' stroke-width='2'/><line x1='30' y1='55' x2='50' y2='55' stroke='%230a0a0a' stroke-width='2'/></g></svg>",
+          "sizes": "96x96",
+          "type": "image/svg+xml"
+        }
+      ]
+    }
+  ]
+}
