@@ -205,6 +205,12 @@ export default function Home() {
   </p>
 </div>
 
+  <p className="text-xs text-muted-foreground mt-8 text-center">
+    ⚠️ Not medical advice. Always consult your doctor before starting any new 
+    fitness, nutrition, or mental wellness program.
+  </p>
+</div>
+
               <motion.div variants={fadeUp} custom={4} className="flex items-center gap-6 pt-4">
                 <div className="flex -space-x-2">
                   {["A", "B", "C", "D"].map((l, i) => (
