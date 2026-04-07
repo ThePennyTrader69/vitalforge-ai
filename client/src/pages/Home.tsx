@@ -150,26 +150,60 @@ export default function Home() {
                 <span className="text-foreground/80">No guesswork. No generic apps.</span>
               </motion.p>
 
-              <motion.div variants={fadeUp} custom={3} className="flex flex-wrap gap-4 pt-2">
-                {isAuthenticated ? (
-                  <Link href="/intake">
-                    <button className="btn-gold px-8 py-4 rounded-sm text-base flex items-center gap-2">
-                      Build My Plan <ArrowRight className="w-4 h-4" />
-                    </button>
-                  </Link>
-                ) : (
-                  <a href={getLoginUrl()}>
-                    <button className="btn-gold px-8 py-4 rounded-sm text-base flex items-center gap-2">
-                      Start Free — 5 Min Setup <ArrowRight className="w-4 h-4" />
-                    </button>
-                  </a>
-                )}
-                <a href="#how-it-works">
-                  <button className="btn-outline-gold px-8 py-4 rounded-sm text-base">
-                    See How It Works
-                  </button>
-                </a>
-              </motion.div>
+              {/* Free Plan Button + Paid Options */}
+<motion.div variants={fadeUp} custom={3} className="flex flex-wrap gap-4 pt-2">
+  {isAuthenticated ? (
+    <Link href="/intake">
+      <button className="btn-gold px-8 py-4 rounded-sm text-base flex items-center gap-2">
+        Build My Plan <ArrowRight className="w-4 h-4" />
+      </button>
+    </Link>
+  ) : (
+    <a href={getLoginUrl()}>
+      <button className="btn-gold px-8 py-4 rounded-sm text-base flex items-center gap-2">
+        Start Free – 5 Min Setup <ArrowRight className="w-4 h-4" />
+      </button>
+    </a>
+  )}
+</motion.div>
+
+{/* Paid Upgrade Options */}
+<div className="mt-12 pt-10 border-t border-border">
+  <h3 className="text-2xl font-bold mb-3 text-center sm:text-left">
+    Ready for the Full Experience?
+  </h3>
+  <p className="text-muted-foreground mb-8 text-center sm:text-left max-w-md">
+    Unlock unlimited plans, weekly auto-adjustments, and priority AI coaching.
+  </p>
+
+  <div className="flex flex-col sm:flex-row gap-4">
+    {/* $49 One-Time */}
+    <a 
+      href="https://buy.stripe.com/3cIaEQ9kj6NC7iM25BaAw00" 
+      target="_blank"
+      className="btn-gold px-8 py-4 rounded-sm text-base flex items-center justify-center gap-2 font-bold hover:bg-[#a38f38] transition-all flex-1"
+    >
+      Get 4-Week Plan — $49 one-time
+    </a>
+
+    {/* $19 Monthly - Most Popular */}
+    <a 
+      href="https://buy.stripe.com/eVq7sE6874Fubz29y3aAw01" 
+      target="_blank"
+      className="btn-gold px-8 py-4 rounded-sm text-base flex items-center justify-center gap-2 font-bold hover:bg-[#a38f38] transition-all flex-1 relative"
+    >
+      Subscribe Monthly — $19/month
+      <span className="absolute -top-2 -right-3 bg-red-600 text-white text-xs px-3 py-1 rounded-full font-medium">
+        Most Popular
+      </span>
+    </a>
+  </div>
+
+  <p className="text-xs text-muted-foreground mt-8 text-center">
+    ⚠️ Not medical advice. Always consult your doctor before starting any new 
+    fitness, nutrition, or mental wellness program.
+  </p>
+</div>
 
               <motion.div variants={fadeUp} custom={4} className="flex items-center gap-6 pt-4">
                 <div className="flex -space-x-2">
